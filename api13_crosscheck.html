@@ -334,7 +334,7 @@ function drawDiff(){
 function show(){
   if(i>=P.length) return finish(true);
   const p=P[i], a=C[p.a], b=C[p.b];
-  $('ncc').textContent='NCC '+p.ncc.toFixed(4);
+  $('ncc').textContent='';
   $('ctx').innerHTML=p.pmcid+' &middot; '+(p.fa===p.fb?('one figure, '+p.fa):(p.fa+' and '+p.fb))+
     ' &middot; '+a.w+'x'+a.h+' and '+b.w+'x'+b.h+
     (p.samespot?' <span class="warn">&middot; same spot in the figure, almost certainly one band detected twice</span>':'');
